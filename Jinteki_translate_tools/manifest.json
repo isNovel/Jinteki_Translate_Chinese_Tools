@@ -1,0 +1,46 @@
+{
+  "manifest_version": 3,
+  "name": "Jinteki 简中工具",
+  "version": "1.0",
+  "description": "中文翻译功能。",
+  "permissions": [
+    "activeTab",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://*.jinteki.net/*",
+    "https://play.sneakdoorbeta.net/*"
+  ],
+  "action": {
+    "default_title": "Jinteki 翻译模式",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://*.jinteki.net/*",
+        "https://play.sneakdoorbeta.net/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "translation.json"
+      ],
+      "matches": [
+        "https://*.jinteki.net/*",
+        "https://play.sneakdoorbeta.net/*"
+      ]
+    }
+  ]
+}
