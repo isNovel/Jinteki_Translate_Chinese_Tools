@@ -1,0 +1,2 @@
+# Jinteki_Translate_Chinese_Tools
+Jinteki_Translate_Chinese_Tools
